@@ -1,0 +1,50 @@
+[
+  {
+    "id": "w-001",
+    "name": "Viper Compact",
+    "price": 450,
+    "range": "short",
+    "recoil": 2,
+    "noise": 3,
+    "concealability": 5,
+    "reliability": 4,
+    "complexity": 2,
+    "tags": ["defense", "urban"]
+  },
+  {
+    "id": "w-002",
+    "name": "Falcon Marksman",
+    "price": 1200,
+    "range": "long",
+    "recoil": 4,
+    "noise": 4,
+    "concealability": 1,
+    "reliability": 5,
+    "complexity": 4,
+    "tags": ["competition", "precision"]
+  },
+  {
+    "id": "w-003",
+    "name": "Sentinel Standard",
+    "price": 800,
+    "range": "medium",
+    "recoil": 3,
+    "noise": 3,
+    "concealability": 3,
+    "reliability": 5,
+    "complexity": 3,
+    "tags": ["defense", "general"]
+  },
+  {
+    "id": "w-004",
+    "name": "Whisper Light",
+    "price": 700,
+    "range": "short",
+    "recoil": 1,
+    "noise": 1,
+    "concealability": 4,
+    "reliability": 3,
+    "complexity": 2,
+    "tags": ["stealth", "collector"]
+  }
+]
